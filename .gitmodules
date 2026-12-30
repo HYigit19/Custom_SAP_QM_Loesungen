@@ -1,0 +1,20 @@
+[submodule "SAP_QM_Migration_Cockpit"]
+	path = SAP_QM_Migration_Cockpit
+	url = https://github.com/HYigit19/SAP_QM_Migration_Cockpit.git
+	branch = main
+[submodule "SAP_QM_Dashboards"]
+	path = SAP_QM_Dashboards
+	url = https://github.com/HYigit19/SAP_QM_Dashboards.git
+	branch = main
+[submodule "SAP_QM_Health_Check"]
+	path = SAP_QM_Health_Check
+	url = https://github.com/HYigit19/SAP_QM_Health_Check.git
+	branch = main
+[submodule "SAP_QM_Fragen"]
+	path = SAP_QM_Fragen
+	url = https://github.com/HYigit19/SAP_QM_Fragen.git
+	branch = main
+[submodule "SAP_QM_Chatbot"]
+	path = SAP_QM_Chatbot
+	url = https://github.com/HYigit19/SAP_QM_Chatbot.git
+	branch = main
