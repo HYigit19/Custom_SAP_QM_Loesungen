@@ -18,3 +18,23 @@
 	path = SAP_QM_Chatbot
 	url = https://github.com/HYigit19/SAP_QM_Chatbot.git
 	branch = main
+[submodule "SAP_QM_Lieferanten-Cockpit"]
+	path = SAP_QM_Lieferanten-Cockpit
+	url = https://github.com/HYigit19/SAP_QM_Lieferanten-Cockpit.git
+	branch = main
+[submodule "SAP_QM_Chargen-Verfolgung"]
+	path = SAP_QM_Chargen-Verfolgung
+	url = https://github.com/HYigit19/SAP_QM_Chargen-Verfolgung.git
+	branch = main
+[submodule "SAP_QM_Fristen-Monitor"]
+	path = SAP_QM_Fristen-Monitor
+	url = https://github.com/HYigit19/SAP_QM_Fristen-Monitor.git
+	branch = main
+[submodule "SAP_QM_Dynamisierungs-Monitor"]
+	path = SAP_QM_Dynamisierungs-Monitor
+	url = https://github.com/HYigit19/SAP_QM_Dynamisierungs-Monitor.git
+	branch = main
+[submodule "SAP_QM_Regelkarten"]
+	path = SAP_QM_Regelkarten
+	url = https://github.com/HYigit19/SAP_QM_Regelkarten.git
+	branch = main
